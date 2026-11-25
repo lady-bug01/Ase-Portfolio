@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Graphics by Ase</title>
+  <style>
+    :root {
+      --bg-dark: #0f0c1b;
+      --card-bg: #1a152e;
+      --pink-primary: #f472b6;
+      --purple-accent: #c084fc;
+      --text-main: #f3f4f6;
+      --text-muted: #9ca3af;
+      --transition-smooth: all 0.3s ease;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: var(--bg-dark);
+      color: var(--text-main);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      padding: 2rem 1rem;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    /* Header styling */
+    .gallery-header {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+
+    .gallery-header h1 {
+      font-size: 2.5rem;
+      color: var(--pink-primary);
+      margin-bottom: 0.5rem;
+    }
+
+    .gallery-header p {
+      color: var(--text-muted);
+      font-size: 1.1rem;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-bottom: 2rem;
+      color: var(--purple-accent);
+      text-decoration: none;
+      font-weight: 600;
+      transition: var(--transition-smooth);
+    }
+
+    .back-link:hover {
+      color: var(--pink-primary);
+    }
+
+    /* Gallery Grid */
+    .flyer-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+    }
+
+    .flyer-card {
+      background: var(--card-bg);
+      border: 1px solid rgba(244, 114, 182, 0.2);
+      border-radius: 12px;
+      overflow: hidden;
+      transition: var(--transition-smooth);
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    }
+
+    .flyer-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--pink-primary);
+      box-shadow: 0 8px 30px rgba(244, 114, 182, 0.3);
+    }
+
+    .flyer-img-container {
+      width: 100%;
+      height: 350px;
+      overflow: hidden;
+      position: relative;
+
+    }
+
+    .flyer-img-container img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      transition: transform 0.5s ease;
+    }
+
+    .flyer-card:hover .flyer-img-container img {
+      transform: scale(1.05);
+    }
+
+    .flyer-info {
+      padding: 1.5rem;
+    }
+
+    .flyer-info h3 {
+      font-size: 1.25rem;
+      margin-bottom: 0.5rem;
+      color: var(--text-main);
+    }
+
+    .flyer-info p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 768px) {
+      .gallery-header h1 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <a href="index.html" class="back-link">← Back to Portfolio</a>
+
+    <div class="gallery-header">
+      <h1>Graphic Design & Flyer Showcase</h1>
+      <p>A collection of creative brand visuals, promotional flyers, and graphic designs.</p>
+    </div>
+
+    <!-- Gallery Grid (Easily add or update your flyers below) -->
+    <div class="flyer-grid">
+      
+      <!-- Flyer Item 1 -->
+      <div class="flyer-card">
+        <div class="flyer-img-container">
+          <!-- Replace 'flyer1.jpg' with your actual image file name -->
+          <img src="Cadeau Flavour Flyer.png" alt="Flyer Design 1">
+        </div>
+        <div class="flyer-info">
+          <h3>Brand Promotion Flyer</h3>
+          <p>Sleek and modern promotional layout designed for digital marketing campaigns.</p>
+        </div>
+      </div>
+
+      <!-- Flyer Item 2 -->
+      <div class="flyer-card">
+        <div class="flyer-img-container">
+          <!-- Replace 'flyer2.jpg' with your actual image file name -->
+          <img src="mitev logo.png" alt="Flyer Design 2">
+        </div>
+        <div class="flyer-info">
+          <h3>Logo Design</h3>
+          <p>Clean typography and engaging visual hierarchy tailored for an educational organization.</p>
+        </div>
+      </div>
+
+      <!-- Flyer Item 3 -->
+      <div class="flyer-card">
+        <div class="flyer-img-container">
+          <!-- Replace 'flyer3.jpg' with your actual image file name -->
+          <img src="mitev.png" alt="Flyer Design 3">
+        </div>
+        <div class="flyer-info">
+          <h3>Services flyer</h3>
+          <p>Showcasing different services offered by Mitev Speech & Special Needs</p>
+        </div>
+      </div>
+
+<!-- Flyer Item 4 -->
+      <div class="flyer-card">
+        <div class="flyer-img-container">
+          <!-- Replace 'flyer4.jpg' with your actual image file name -->
+          <img src="sharon flyer.png" alt="Flyer Design 1">
+        </div>
+        <div class="flyer-info">
+          <h3>Sign Out Flyer</h3>
+          <p>Invitation for Celebration of another great milestone.</p>
+        </div>
+      </div>
+
+      <!-- Flyer Item 5 -->
+      <div class="flyer-card">
+        <div class="flyer-img-container">
+          <!-- Replace 'flyer5.jpg' with your actual image file name -->
+          <img src="price list sample.png" alt="Flyer Design 2">
+        </div>
+        <div class="flyer-info">
+          <h3>Price List Flyer</h3>
+          <p>Simple design showcasing clear food prices for a restaurant. </p>
+        </div>
+      </div>
+
+      <!-- Flyer Item 6 -->
+      <div class="flyer-card">
+        <div class="flyer-img-container">
+          <!-- Replace 'flyer6.jpg' with your actual image file name -->
+          <img src="ase flyer.png" alt="Flyer Design 3">
+        </div>
+        <div class="flyer-info">
+          <h3>Bootcamp flyer</h3>
+          <p>A vibrant design for tech bootcamp.</p>
+        </div>
+      </div>
+
+<!-- Flyer Item 7 -->
+      <div class="flyer-card">
+        <div class="flyer-img-container">
+          <!-- Replace 'flyer7.jpg' with your actual image file name -->
+          <img src="template.png" alt="Flyer Design 3">
+        </div>
+        <div class="flyer-info">
+          <h3>Bootcamp flyer</h3>
+          <p>A vibrant design for tech bootcamp.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

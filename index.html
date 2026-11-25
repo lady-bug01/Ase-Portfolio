@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ase's Tech World | Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Top Navigation Bar -->
+  <header class="navbar">
+    <div class="logo-container">
+      <img src="logo.png" alt="Ase Logo" class="logo-img">
+      <span class="logo-text">ASE<span class="dot">.</span></span>
+    </div>
+    
+    <button class="menu-toggle" id="mobile-menu" aria-label="Toggle navigation">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </button>
+
+   <!-- Top Navigation Bar -->
+  <nav class="navbar slide-down-nav" id="navbar">
+    <div class="container nav-container">
+      <!-- Logo image -->
+      <a href="#home" class="nav-logo">
+        <img src="logo.png" alt="Ase" class="logo-img">
+        <span>Imiefase Sarah</span>
+      </a>
+
+      <!-- Navigation Links (Desktop & Mobile Dropdown) -->
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#work" class="nav-link">Work</a></li>
+        <li><a href="#blog" class="nav-link">Blog</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <!-- Mobile Hamburger Menu Toggle Button -->
+      <div class="hamburger" id="hamburger">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </div>
+    </div>
+  </nav>
+  </header>
+
+  <!-- Hero Section with Changing Words -->
+  <section id="home" class="hero section-transition">
+    <div class="hero-container">
+      <div class="hero-content">
+        <span class="hero-subtitle"> Welcome To My Tech Space </span>
+      
+          <!-- Changing Rotating Write-ups -->
+          <h1 class="hero-title">
+  Hi, I'm Ase 👋<br>
+  <span class="changing-text-wrapper">
+    <span class="word">Physiotherapist</span>
+    <span class="word">Web/Graphics <br>Designer</span>
+    <span class="word">Technical Writer</span>
+    <span class="word">SEO + AI Enthusiast</span>
+    <span class="word">Online Tutor</span>
+  </span>
+</h1>
+        </h1>
+
+        <p class="role-text">
+          Hi, I'm Ase 👋 A Passionate 
+          <span class="highlight-role">Physiotherapist & Web Specialist</span>
+        </p>
+
+        <p class="hero-desc">
+          Bridging clinical care, web development, and AI tech workflows to build interactive digital-health tools and clean content.
+        </p>
+
+        <div class="hero-btns">
+          <a href="#contact" class="btn btn-primary">Hire Me</a>
+          <a href="#services" class="btn btn-outline">View Services</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="profile-card-glow">
+          <img src="profile.jpg" alt="Ase Profile Picture" class="profile-img">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section light-bg section-transition">
+    <div class="container about-grid">
+      <div class="about-info">
+        <h2>About Me</h2>
+        <h3>Physiotherapy Graduate & Creative Technologist</h3>
+        <p>I build beautiful web interfaces and create beautiful designsfor your brand and offer health-tech solutions that merge clinical insight. Passionate about modern web development, user experience, SEO and technical writing.</p>
+        
+        <div class="contact-details">
+          <p><strong>Freelance:</strong> <span>Available</span></p>
+          <p><strong>Email:</strong> <a href="mailto:imiefasep@gmail.com">imiefasep@gmail.com</a></p>
+          <p><strong>Location:</strong> <span>Nigeria</span></p>
+        </div>
+
+        <div class="cv-wrapper">
+          <a href="IMIEFASE SARAH'S RESUME.pdf" class="btn-cv-blink" download target="_blank">
+            📥 Download My CV
+          </a>
+        </div>
+      </div>
+
+      <!-- Fatter Skill Bars -->
+      <div class="skills-section" id="skills">
+        <h3>Coding & Tech Skills</h3>
+        
+        <p>HTML & Responsive Layouts</p>
+        <div class="progress-bar"><div class="progress" style="width: 95%;"><span>95%</span></div></div>
+
+        <p>CSS & Techy Animations</p>
+        <div class="progress-bar"><div class="progress" style="width: 90%;"><span>90%</span></div></div>
+
+        <p>JavaScript Development</p>
+        <div class="progress-bar"><div class="progress" style="width: 80%;"><span>80%</span></div></div>
+
+        <p>WordPress</p>
+        <div class="progress-bar"><div class="progress" style="width: 96%;"><span>96%</span></div></div>
+
+        <p>Graphic Design</p>
+        <div class="progress-bar"><div class="progress" style="width: 92%;"><span>92%</span></div></div>
+
+        <p>AI & Tech Workflows</p>
+        <div class="progress-bar"><div class="progress" style="width: 85%;"><span>85%</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="section section-transition">
+    <div class="container">
+      <h2 class="section-title">My Services</h2>
+      <p class="section-desc">Tailored digital solutions at the intersection of healthcare, design, and education.</p>
+      
+      <div class="services-grid">
+        <div class="service-box">
+          <div class="service-icon">💻</div>
+          <h3>Design & Development</h3>
+          <p>Building high-converting websites and graphics that bring your digital brand to life.</p>
+        </div>
+        
+        <div class="service-box">
+          <div class="service-icon">🔍</div>
+          <h3>SEO Consultancy</h3>
+          <p>Optimizing your web content and structure to rank higher, drive organic traffic, and boost online visibility.</p>
+        </div>
+        
+        <div class="service-box">
+          <div class="service-icon">🩺</div>
+          <h3>Health-Tech Digital Tools</h3>
+          <p>Creating interactive wellness utilities, ergonomic calculators, and health applications merging clinical care with tech.</p>
+        </div>
+
+        <div class="service-box">
+          <div class="service-icon">📚</div>
+          <h3>Online Tutoring</h3>
+          <p>Providing clear, structured, and engaging tutoring sessions on web development, tech workflows, and sciences.</p>
+        </div>
+
+        <div class="service-box">
+          <div class="service-icon">✍️</div>
+          <h3>Health-Tech Writing</h3>
+          <p>Crafting authoritative articles, guides, and documentation on physiotherapy, healthcare trends, and AI technology.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Skills Section (Zoom from Bottom + Colored Counting Bars) -->
+  <section id="skills" class="section section-transition">
+    <div class="container">
+      <h2 class="section-title">My Technical Skills</h2>
+      <p class="section-desc">Tools and technologies I use to build robust digital experiences.</p>
+
+      <div class="skills-grid-container">
+        <!-- Coding Category -->
+        <div class="skill-category">
+          <h3>Coding & Development</h3>
+          
+          <div class="skill-item">
+            <div class="skill-info">
+              <span>HTML5 & Semantic Markup</span>
+              <span class="counter-val" data-target="95">0%</span>
+            </div>
+            <div class="progress-bar"><div class="progress-fill" data-width="95%"></div></div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-info">
+              <span>Graphics Design</span>
+              <span class="counter-val" data-target="92">0%</span>
+            </div>
+            <div class="progress-bar"><div class="progress-fill" data-width="92%"></div></div>
+          </div>
+<div class="skill-item">
+            <div class="skill-info">
+              <span>Wordpress and other NoCodes</span>
+              <span class="counter-val" data-target="96">0%</span>
+            </div>
+            <div class="progress-bar"><div class="progress-fill" data-width="96%"></div></div>
+          </div>
+<div class="skill-item">
+            <div class="skill-info">
+              <span>CSS3, Flexbox & Animations</span>
+              <span class="counter-val" data-target="90">0%</span>
+            </div>
+            <div class="progress-bar"><div class="progress-fill" data-width="90%"></div></div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-info">
+              <span>JavaScript (ES6+)</span>
+              <span class="counter-val" data-target="80">0%</span>
+            </div>
+            <div class="progress-bar"><div class="progress-fill" data-width="80%"></div></div>
+          </div>
+        </div>
+
+        <!-- Healthcare & Content Category -->
+        <div class="skill-category">
+          <h3>Healthcare & Content</h3>
+          
+          <div class="skill-item">
+            <div class="skill-info">
+              <span>Physiotherapy & Clinical Care</span>
+              <span class="counter-val" data-target="98">0%</span>
+            </div>
+            <div class="progress-bar"><div class="progress-fill" data-width="98%"></div></div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-info">
+              <span>Technical & Health Writing</span>
+              <span class="counter-val" data-target="92">0%</span>
+            </div>
+            <div class="progress-bar"><div class="progress-fill" data-width="92%"></div></div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-info">
+              <span>AI & Tech Workflows</span>
+              <span class="counter-val" data-target="85">0%</span>
+            </div>
+            <div class="progress-bar"><div class="progress-fill" data-width="85%"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section (Slide-in from Left + Detailed Drop-down Accordions) -->
+  <section id="education" class="section light-bg section-transition">
+    <div class="container">
+      <h2 class="section-title">Education & Credentials</h2>
+      <p class="section-desc">My academic background and professional certifications.</p>
+
+      <div class="education-accordion">
+        
+        <!-- Accordion Item 1 (Added slide-from-left directly here) -->
+        <div class="accordion-item slide-from-left">
+          <button class="accordion-header">
+            <div class="accordion-title-wrap">
+              <span class="badge">Degree</span>
+              <span>Bachelor of Physiotherapy (BPT)</span>
+            </div>
+            <span class="icon">+</span>
+          </button>
+          <div class="accordion-content">
+            <div class="accordion-body-inner">
+              <p class="inst-name">🏛️ University of Benin (UNIBEN)</p>
+              <p class="desc-text">Trained extensively in Human Anatomy, Human Physiology, Clinical Biomechanics, Patient Rehabilitation, Postural Ergonomics, and Therapeutic care systems.</p>
+              <ul class="detail-list">
+                <li><span>Focus:</span> Patient's Health</li>
+                <li><span>Status:</span> Graduate</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Accordion Item 2 (Added slide-from-left directly here) -->
+        <div class="accordion-item slide-from-left">
+          <button class="accordion-header">
+            <div class="accordion-title-wrap">
+              <span class="badge">Certification</span>
+              <span>Red Cross First Aid Certification</span>
+            </div>
+            <span class="icon">+</span>
+          </button>
+          <div class="accordion-content">
+            <div class="accordion-body-inner">
+              <p class="inst-name">🏥 Nigerian Red Cross Society, University of Benin Detachment</p>
+              <p class="desc-text">Certified professional training in emergency response, life-saving medical interventions, trauma care, and safety compliance protocols.</p>
+              <ul class="detail-list">
+                <li><span>Focus:</span> Emergency Response & Life Support</li>
+                <li><span>Status:</span> Certified First Aider 01</li>
+                <li><span>Status:</span> Certified First Aider 02</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <!-- Accordion Item 2b (Added slide-from-left directly here) -->
+        <div class="accordion-item slide-from-left">
+          <button class="accordion-header">
+            <div class="accordion-title-wrap">
+              <span class="badge">Certification</span>
+              <span>Web Developer Certification</span>
+            </div>
+            <span class="icon">+</span>
+          </button>
+          <div class="accordion-content">
+            <div class="accordion-body-inner">
+              <p class="inst-name">🏥 Learnhub Africa</p>
+              <p class="desc-text">Certified professional Web Developer with essential tools.</p>
+              <ul class="detail-list">
+                <li><span>Focus:</span> Front-End Developer</li>
+                <li><span>Status:</span> Certified Web Developer</li>
+                
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Accordion Item 3 (Added slide-from-left directly here) -->
+        <div class="accordion-item slide-from-left">
+          <button class="accordion-header">
+            <div class="accordion-title-wrap">
+              <span class="badge">Specialization</span>
+              <span>Web Development & Tech Workflows</span>
+            </div>
+            <span class="icon">+</span>
+          </button>
+          <div class="accordion-content">
+            <div class="accordion-body-inner">
+              <p class="inst-name">💻 Independent Tech & AI Engineering</p>
+              <p class="desc-text">Specialized hands-on mastery in modern responsive web architectures, HTML5, CSS3, JavaScript scripting, Graphics and AI-assisted digital pipelines.</p>
+              <ul class="detail-list">
+                <li><span>Focus:</span> Digital Design, Health-Tech Apps & SEO</li>
+                <li><span>Status:</span> Active Builder & Consultant</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!-- Experience Section (Professional timeline with slide-in transition) -->
+  <section id="experience" class="section section-transition">
+    <div class="container">
+      <h2 class="section-title">Work Experience</h2>
+      <p class="section-desc">My professional journey bridging healthcare, technology, and consultancy.</p>
+
+      <div class="experience-timeline">
+        
+        <!-- Experience Item 1 -->
+        <div class="timeline-item slide-from-left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-badge">Present</span>
+            <h3>Front-End Developer & AI + SEO speacialist </h3>
+            <p class="timeline-company">Learnhub Africa • Warri</p>
+            <p class="timeline-desc">Building responsive and interactive websites/applications & graphics</p>
+          </div>
+        </div>
+
+        <!-- Experience Item 2 -->
+        <div class="timeline-item slide-from-left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-badge">Consultancy</span>
+            <h3>SEO Consultant & Technical Writer</h3>
+            <p class="timeline-company">Learnhub Africa</p>
+            <p class="timeline-desc">Optimizing web architectures, driving organic traffic, and writing authoritative technical articles on healthcare, ergonomics, and AI workflows.</p>
+          </div>
+        </div>
+
+        <!-- Experience Item 3 -->
+        <div class="timeline-item slide-from-left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-badge">Clinical & Safety</span>
+            <h3>Physiotherapist</h3>
+            <p class="timeline-company">Student Posting at UBTH, FMC Asaba & National Orthopedic Hospital, Igbobi.<br> </p>
+            <p class="timeline-desc">Applied physical tharapy principles, human anatomy, biomechanics, and emergency response protocols to ensure patient recovery and safety compliance.</p>
+          </div>
+        </div>
+
+<!-- Experience Item 4 -->
+        <div class="timeline-item slide-from-left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-badge">Emergency Services</span>
+            <h3>Red Cross First Aider</h3>
+            <p class="timeline-company">Volunteer at Nigerian Red Cross, University of Benin Detachment. (2023-2026)</p>
+            <p class="timeline-desc">Applied first aid skills ensured emergency response protocols to ensure patient recovery and safety compliance.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Work / Portfolio Section -->
+  <section id="work" class="section light-bg section-transition">
+    <div class="container">
+      <h2 class="section-title">My Portfolio & Works</h2>
+      <p class="section-desc">Explore projects categorized across web development, Graphic design, writing, and more.</p>
+
+      <!-- Category Navigation Filter Bar -->
+      <div class="work-filter-nav">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="websites">Websites(Projects)</button>
+        <button class="filter-btn" data-filter="designs">Graphic Designs</button>
+        <button class="filter-btn" data-filter="others">Others</button>
+      </div>
+
+      <!-- Portfolio Grid -->
+      <div class="work-grid">
+
+        <!-- Work Item 1 (Websites(Projects) Category) -->
+        <div class="work-card" data-category="websites">
+          <div class="work-img-container">
+            <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=800&auto=format&fit=crop" alt="Ergonomic Posture Checker" class="work-img">
+            <div class="work-overlay">
+              <span class="work-tag">Websites</span>
+              <h3>Ergonomic Posture Checker Tool</h3>
+              <p>An interactive web application evaluating posture and providing physical therapy guidance.</p>
+              <div class="work-links">
+                <a href="https://lady-bug01.github.io/ergonomic-posture-check-tool/" target="_blank" class="work-btn">Live Demo ↗</a>
+                <a href="https://lady-bug01.github.io/ergonomic-posture-check-tool/" target="_blank" class="work-btn-outline">GitHub</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Work Item 2 (Designs Category) -->
+        <div class="work-card" data-category="designs">
+          <div class="work-img-container">
+            <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=800&auto=format&fit=crop" alt="Girl-Tech UI/UX Brand Kit" class="work-img">
+            <div class="work-overlay">
+              <span class="work-tag">Graphic Designs</span>
+              <h3></h3>
+              <p>View & feel eyes with our exceptional designs.</p>
+              <div class="work-links">
+                <a href="graphics.html" target="_blank" class="work-btn">View Designs ↗</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+        <!-- Work Item 4 (Others Category) -->
+        <div class="work-card" data-category="others">
+          <div class="work-img-container">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=800&auto=format&fit=crop" alt="Online Tutoring Hub" class="work-img">
+            <div class="work-overlay">
+              <span class="work-tag">Others</span>
+              <h3>Interactive Science & Web Tutor Hub</h3>
+              <p>Structured online learning modules and coding guides for tech students.</p>
+              <div class="work-links">
+                <a href="#" target="_blank" class="work-btn">Explore Hub ↗</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Work Item 5 (Added Extra Websites(Projects) Category Example) -->
+        <div class="work-card" data-category="websites">
+          <div class="work-img-container">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=800&auto=format&fit=crop" alt="Health-Tech Dashboard" class="work-img">
+            <div class="work-overlay">
+              <span class="work-tag">Websites(Projects)</span>
+              <h3>Patient Wellness Dashboard</h3>
+              <p>A responsive front-end dashboard tracking patient recovery metrics and routines.</p>
+              <div class="work-links">
+                <a href="#" target="_blank" class="work-btn">Live Demo ↗</a>
+                <a href="#" target="_blank" class="work-btn-outline">GitHub</a>
+              </div>
+            </div>
+          </div>
+        </div>
+ <!-- Work Item 7 (Added Extra Websites(Projects) Category Example) -->
+        <div class="work-card" data-category="websites">
+          <div class="work-img-container">
+            <img src="mitev logo.png" alt="Speech Academy Site" class="work-img">
+            <div class="work-overlay">
+              <span class="work-tag">Websites(Projects)</span>
+              <h3>Mitev Speech & Special Needs</h3>
+              <p>Where every child's voice is nurtured with care, patience, and tailored support, visit our site today.</p>
+              <div class="work-links">
+                <a href="#" target="_blank" class="work-btn">Live Demo ↗</a>
+                <a href="#" target="_blank" class="work-btn-outline">GitHub</a>
+              </div>
+            </div>
+          </div>
+        </div>
+         <!-- Work Item 8 (Added Extra Websites(Projects) Category Example) -->
+        <div class="work-card" data-category="websites">
+          <div class="work-img-container">
+            <img src="https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=1600&q=80"alt="Red Cross Web App" class="work-img">
+            <div class="work-overlay">
+              <span class="work-tag">Websites(Projects)</span>
+              <h3>Red Cross Society</h3>
+              <p>A responsive web app for Crossers in University of Benin showing history, principles, first-aid manual and generalities of The Red Cross Society.</p>
+              <div class="work-links">
+                <a href="#" target="_blank" class="work-btn">Live Demo ↗</a>
+                <a href="#" target="_blank" class="work-btn-outline">GitHub</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+      </div>
+    </div>
+  </section>
+
+<!-- Blog Section -->
+  <section id="blog" class="section section-transition">
+    <div class="container">
+      <h2 class="section-title">Latest Articles & Insights</h2>
+      <p class="section-desc">Thoughts, tutorials, and deep-dives into health-tech, physiotherapy, and front-end development.</p>
+
+      <div class="blog-grid">
+        <!-- Blog Post 1 -->
+        <article class="blog-card">
+          <div class="blog-img-container">
+            <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=800&auto=format&fit=crop" alt="Blog 1" class="blog-img">
+            <span class="blog-tag">Tech(CSS)</span>
+          </div>
+          <div class="blog-content">
+            <span class="blog-date">📅 May 03, 2022</span>
+            <h3>How to Use CSS Dark Overlay in your CSS Styling</h3>
+            <p>Understanding how CSS tools are used to create overlay feature step by step.</p>
+            <a href="https://medium.com/@sarahimie/how-to-use-dark-overlay-in-your-css-styling-823b79576149?sharedUserId=sarahimie" target="_blank" class="blog-read-btn">Read More ↗</a>
+          </div>
+        </article>
+
+        <!-- Blog Post 2 -->
+        <article class="blog-card">
+          <div class="blog-img-container">
+            <img src="TOKENISED REAL ESTATE.webp" alt="Blog 2" class="blog-img">
+            <span class="blog-tag">Web 3 Research</span>
+          </div>
+          <div class="blog-content">
+            <span class="blog-date">📅 April 08, 2024</span>
+            <h3>Tokenised Real Estate</h3>
+            <p>A step-by-step walkthrough on Tokenised Real Estates, regulatory frameworks, market trends, benefits & challenges faced.</p>
+            <a href="https://medium.com/@sarahimie/tokenised-real-estate-5f92c9d99757?sharedUserId=sarahimie" target="_blank" class="blog-read-btn">Read More ↗</a>
+          </div>
+        </article>
+
+        <!-- Blog Post 3 -->
+        <article class="blog-card">
+          <div class="blog-img-container">
+            <img src="sit.jpg" alt="Blog 3" class="blog-img">
+            <span class="blog-tag">Ergonomics</span>
+          </div>
+          <div class="blog-content">
+            <span class="blog-date">📅 November 20, 2026</span>
+            <h3>Why Your Desk Is Hurting You (and How to Fix It)</h3>
+            <p>Practical physical therapy tips and stretches every individual needs to prevent chronic back and neck strain.</p>
+            <a href="https://lady-bug01.github.io/ergonomic-posture-check-tool/article.html" target="_blank" class="blog-read-btn">Read More ↗</a>
+          </div>
+        </article>
+
+         <!-- Blog Post 4 -->
+        <article class="blog-card">
+          <div class="blog-img-container">
+            <img src="productive.png" alt="Blog 4" class="blog-img">
+            <span class="blog-tag">Wasted</span>
+          </div>
+          <div class="blog-content">
+            <span class="blog-date">📅 November 29, 2026</span>
+            <h3>Ever felt Unproductive before?</h3>
+            <p>Just an unpopular opinion, having 27 browser tabs open at once does not make you a CEO.</p>
+            <a href="https://www.linkedin.com/posts/peter-imiefase-sarah-88a8a622b_personalgrowth-productivity-worklife-activity-7529155713781358592-tkGh?utm_source=share&utm_medium=member_desktop&rcm=ACoAADmeZ2oBZ7WyU3XBn0ZgCcWlMZXfkDbNT64" target="_blank" class="blog-read-btn">Read More ↗</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section (Two-Column Split Layout) -->
+  <section id="contact" class="section light-bg section-transition">
+    <div class="container">
+      <h2 class="section-title">Get In Touch</h2>
+      <p class="section-desc">Have a project, inquiry, or collaboration in mind? Let's talk!</p>
+
+      <div class="contact-grid">
+        <!-- Left Side: Box Style Form -->
+        <div class="contact-form-box">
+          <h3>Send Me a Message</h3>
+          <form action="https://formspree.io/f/xrpqbpkb" method="POST">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" placeholder="Imiefase Sarah" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" placeholder="imiefasep@gmail.com" required>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" placeholder="Project Inquiry / Consultancy" required>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" rows="5" placeholder="Tell me about your project or idea..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary form-submit-btn">Send Message 🚀</button>
+          </form>
+        </div> 
+
+        <!-- Right Side: Contact Info & Social Icons -->
+        <div class="contact-info-box">
+          <h3>Contact Information</h3>
+          <p class="contact-lead">Feel free to reach out directly through any of the channels below. I'm always open to discussing new projects and creative ideas.</p>
+
+          <div class="info-item">
+            <span class="info-icon">📍</span>
+            <div>
+              <strong>Location:</strong>
+              <p>Warri, Delta State, Nigeria</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <span class="info-icon">📧</span>
+            <div>
+              <strong>Email:</strong>
+              <p><a href="mailto:imiefasep@gmail.com">imiefasep@gmail.com</a></p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <span class="info-icon">📱</span>
+            <div>
+              <strong>Phone / WhatsApp:</strong>
+              <p><a href="tel:+2348143493403">+234 814 349 3403</a></p>
+            </div>
+          </div>
+
+         <div class="contact-socials-wrap">
+            <strong>Find Me Online:</strong>
+            <div class="contact-social-icons">
+              <a href="https://github.com/lady-bug01" target="_blank" title="GitHub">GitHub</a>
+              <a href="https://www.linkedin.com/in/peter-imiefase-sarah-88a8a622b/" target="_blank" title="LinkedIn">LinkedIn</a>
+              <a href="https://x.com/PeterImiefase" target="_blank" title="Twitter">Twitter</a>
+              <a href="https://www.instagram.com/ase_tech_world/" target="_blank" title="Instagram">Instagram</a>
+              <a href="https://web.facebook.com/profile.php?id=100083326659782" target="_blank" title="Facebook">Facebook</a>
+              <a href="https://medium.com/@sarahimie" target="_blank" title="Medium">Medium</a>
+              <a href="https://wa.me/08143493403" target="_blank" title="WhatsApp">WhatsApp</a>
+            </div>
+          </div>
+        </div>
+  </section>
+
+  <!-- Footer Section (Simple Div with Words Transitioning from Bottom) -->
+  <footer class="footer-section">
+    <div class="container footer-container slide-up-footer">
+      <div class="footer-nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#experience">Experience</a>
+        <a href="#work">Work</a>
+        <a href="#blog">Blog</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="footer-social-links">
+        <a href="https://github.com/lady-bug01" target="_blank">GitHub</a>
+        <a href="https://www.linkedin.com/in/peter-imiefase-sarah-88a8a622b/" target="_blank">LinkedIn</a>
+        <a href="https://x.com/PeterImiefase" target="_blank">Twitter</a>
+        <a href="https://www.instagram.com/ase_tech_world/" target="_blank">Instagram</a>
+        <a href="https://web.facebook.com/profile.php?id=100083326659782" target="_blank">Facebook</a>
+        <a href="https://medium.com/@sarahimie" target="_blank">Medium</a>
+        <a href="https://wa.me/08143493403" target="_blank">WhatsApp</a>
+      </div>
+
+      <p class="copyright">© 2026 Sarah Imiefase. All rights reserved. Crafted with care & code.</p>
+    </div>
+  </footer>
+
+  <!-- JavaScript for Work Filter Buttons -->
+  <script>
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const workCards = document.querySelectorAll('.work-card');
+
+    filterButtons.forEach(button => {
+      button.addEventListener('click', () => {
+        filterButtons.forEach(btn => btn.classList.remove('active'));
+        button.classList.add('active');
+
+        const filterValue = button.getAttribute('data-filter');
+
+        workCards.forEach(card => {
+          if (filterValue === 'all' || card.getAttribute('data-category') === filterValue) {
+            card.style.display = 'block';
+            setTimeout(() => card.style.opacity = '1', 50);
+          } else {
+            card.style.opacity = '0';
+            setTimeout(() => card.style.display = 'none', 300);
+          }
+        });
+      });
+    });
+  </script>
+<script>
+  // Intersection Observer for Scroll Animations, Counting & Progress Fill
+  const observerOptions = {
+    root: null,
+    threshold: 0.15
+  };
+
+  const observer = new IntersectionObserver((entries, observer) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('appear');
+
+        // Trigger skill bar fill & counter animation when entering skills section
+        if (entry.target.id === 'skills' && !entry.target.dataset.animated) {
+          entry.target.dataset.animated = "true";
+          
+          document.querySelectorAll('.progress-fill').forEach(bar => {
+            bar.style.width = bar.getAttribute('data-width');
+          });
+
+          document.querySelectorAll('.counter-val').forEach(counter => {
+            const target = +counter.getAttribute('data-target');
+            let count = 0;
+            const speed = 15;
+            const updateCount = () => {
+              count++;
+              if (count <= target) {
+                counter.textContent = count + '%';
+                setTimeout(updateCount, speed);
+              } else {
+                counter.textContent = target + '%';
+              }
+            };
+            updateCount();
+          });
+        }
+      }
+    });
+  }, observerOptions);
+
+  document.querySelectorAll('.section-transition').forEach(section => {
+    observer.observe(section);
+  });
+
+  // Accordion drop-down logic
+  document.querySelectorAll('.accordion-header').forEach(button => {
+    button.addEventListener('click', () => {
+      const item = button.parentElement;
+      const isActive = item.classList.contains('active');
+      
+      document.querySelectorAll('.accordion-item').forEach(acc => {
+        acc.classList.remove('active');
+      });
+
+      if (!isActive) {
+        item.classList.add('active');
+      }
+    });
+  });
+</script>
+  <!-- JavaScript for Scroll Transitions & Mobile Menu -->
+  
+  <script>
+  const hamburger = document.getElementById('hamburger');
+  const navMenu = document.getElementById('navMenu');
+  const navLinks = document.querySelectorAll('.nav-link');
+
+  // Toggle mobile menu visibility
+  hamburger.addEventListener('click', () => {
+    hamburger.classList.toggle('active');
+    navMenu.classList.toggle('active');
+  });
+
+  // Close mobile menu automatically when a link is clicked
+  navLinks.forEach(link => {
+    link.addEventListener('click', () => {
+      hamburger.classList.remove('active');
+      navMenu.classList.remove('active');
+    });
+  });
+</script>
+</body>
+</html>
